@@ -43,16 +43,20 @@ I began with **HTML, CSS, and browser JavaScript** 🌐 and gradually moved towa
 ## 📌 Featured Projects
 
 ### 🐍 Python
-- 🚦 **Mermes** — simple and useful Ethernet traffic generator  
-- 🔐 **ArgonLock** — simple key lock with **TOTP** authentication
-- ⛅️ **WeatherOracle** - cool IoT project that uses flask and esp32 to communicate and share weather information
-- 🏡 **gm-osint** - OSINT tool to find nearby objects in different areas
-- 🤳🏻 **bloger** - in developing...
+- 🚦 **[Mermes](https://github.com/limbogeom/Mermes-trafic-generator)** — simple and useful Ethernet traffic generator  
+- 🔐 **[ArgonLock](https://github.com/limbogeom/ArgonLock)** — simple key lock with **TOTP** authentication
+- ⛅️ **[WeatherOracle](https://github.com/limbogeom/WeatherOracle)** - cool IoT project that uses flask and esp32 to communicate and share weather information
+- 🏡 **gm-osint**(dm me for testing) - OSINT tool to find nearby objects in different areas
+- 💡 **[BLE-LED-AMBILIGHT](https://github.com/limbogeom/BLE-LED-AMBILIGHT)** — turns a cheap Bluetooth LED strip into a PC Ambilight: screen capture, gamma correction and smoothing, streamed over BLE
 
 ### ⚙️ C++
 - ⚛️ **atomicBrowser** — simple web browser fully in console with only basic tags for better
 productivity on old laptops/PC's
 ---
+
+## 🌐 My prod sites
+- **👨 [LooksAI](https://looks-ai-umber.vercel.app/)** — site where you can measure your appearance from 1 to 10 with a lot of different metrics
+- **🏪 [P4G Store](https://p4g-store.vercel.app/)** — Site for a client, which unfortunately did not take this work, the site shop with a variety of offers settings and a cool design + hidden admin panel
 
 ## 📊 GitHub Stats
 
@@ -61,7 +65,7 @@ productivity on old laptops/PC's
 
 ---
 
-## 🎯 Goals for 2026
+## 🎯 Goals for 2027
 - 🧠 Go deeper into **algorithms & math**
 - 🌍 Contribute to **open-source**
 - 🐕 Make a lot of cool **pet projects**
@@ -70,8 +74,8 @@ productivity on old laptops/PC's
 
 ## 🧠 Currently
 - 🧩 Improving my portfolio
-- 🚀 Building telegram store
 - ⚙️ Learning more about analysis
+- ⚙️ Learning more about ML
 
 ---
 
