@@ -43,7 +43,7 @@ I began with **HTML, CSS, and browser JavaScript** 🌐 and gradually moved towa
 ## 📌 Featured Projects
 
 ### 🐍 Python
-- 🚦 **Mermes** — simple and useful traffic generator  
+- 🚦 **Mermes** — simple and useful Ethernet traffic generator  
 - 🔐 **ArgonLock** — simple key lock with **TOTP** authentication
 - ⛅️ **WeatherOracle** - cool IoT project that uses flask and esp32 to communicate and share weather information
 - 🏡 **gm-osint** - OSINT tool to find nearby objects in different areas
