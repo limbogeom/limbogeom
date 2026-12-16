@@ -50,7 +50,7 @@ I began with **HTML, CSS, and browser JavaScript** 🌐 and gradually moved towa
 - 💡 **[BLE-LED-AMBILIGHT](https://github.com/limbogeom/BLE-LED-AMBILIGHT)** — turns a cheap Bluetooth LED strip into a PC Ambilight: screen capture, gamma correction and smoothing, streamed over BLE
 
 ### ⚙️ C++
-- ⚛️ **atomicBrowser** — simple web browser fully in console with only basic tags for better
+- ⚛️ **[atomicBrowser]("https://github.com/limbogeom/atomicBrowser")** — simple web browser fully in console with only basic tags for better
 productivity on old laptops/PC's
 ---
 
